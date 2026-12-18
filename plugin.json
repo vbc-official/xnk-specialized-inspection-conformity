@@ -1,0 +1,17 @@
+{
+  "name": "xnk-specialized-inspection-conformity",
+  "displayName": "Thực hiện kiểm tra chuyên ngành, công bố hợp quy và kiểm dịch XNK",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/xnk-specialized-inspection-conformity",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thực hiện kiểm tra chuyên ngành, công bố hợp quy và kiểm dịch XNK - Xác định danh mục hàng hóa thuộc diện kiểm tra chuyên ngành | AI Skill Xuất nhập khẩu & Hải quan",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill xnk-specialized-inspection-conformity cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho xnk-specialized-inspection-conformity"
+  ]
+}
